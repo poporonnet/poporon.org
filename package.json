@@ -2,7 +2,7 @@
   "name": "poporon.net",
   "type": "module",
   "version": "0.0.1",
-  "packageManager": "pnpm@10.34.3",
+  "packageManager": "pnpm@10.34.9",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -16,7 +16,7 @@
     "@astrojs/check": "^0.9.0",
     "@iconify-json/tabler": "^1.2.16",
     "@tailwindcss/vite": "^4.0.5",
-    "astro": "^5.0.0",
+    "astro": "^7.0.0",
     "astro-icon": "^1.1.5",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.4.5"
