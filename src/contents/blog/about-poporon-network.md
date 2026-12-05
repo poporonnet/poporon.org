@@ -89,13 +89,12 @@ kaniwriter では Web Serial API を利用して mruby/c の標準書き込み�
 - 開発期間: 2023.12~現在
 - 使用技術:
   - kcmsf: React
-  - kcms:  TypeScript (on Bun), Hono
+  - kcms: TypeScript (on Bun), Hono
 
 島根県松江市で開催されている [Matz葉がにロボコン](https://www.shimane-oss.org/kanirobo) で利用するために開発された，ロボットコンテストの当日運営を支援するシステムです．
-kcmsがバックエンド，kcmsfがフロントエンドの実装で、現在はkcmsxとしてモノレポ化されています.
-大会運営に必要なチームの出欠確認，試合の組み合わせ生成，得点計算機能などが実装されています。
+kcmsがバックエンド，kcmsfがフロントエンドの実装で，現在はkcmsxとしてモノレポ化されています.
+大会運営に必要なチームの出欠確認，試合の組み合わせ生成，得点計算機能などが実装されています．
 
 ## さいごに
 
-この短い記事を書くのに1年かかりました。Poporon Networkをよろしくお願いします。
-
+この短い記事を書くのに1年かかりました．Poporon Networkをよろしくお願いします．
