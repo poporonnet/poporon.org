@@ -13,7 +13,7 @@ importers:
         version: 0.9.12(@emnapi/runtime@2.0.0-beta.2)(prettier-plugin-astro@0.14.1)(prettier@3.10.3)(typescript@5.9.3)
       '@iconify-json/tabler':
         specifier: ^1.2.16
-        version: 1.2.53
+        version: 1.2.54
       '@tailwindcss/vite':
         specifier: ^4.0.5
         version: 4.3.5(vite@8.3.6(@types/node@25.0.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -443,8 +443,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@iconify-json/tabler@1.2.53':
-    resolution: {integrity: sha512-EJA1VCrZqZ7CLuijjhiqS+0gRwcywY/UtPm6lQ3gA+B9bvzHfNewtClPBMS1WXac8tLR79Dgiv2PsXyU6uAzUA==}
+  '@iconify-json/tabler@1.2.54':
+    resolution: {integrity: sha512-OqT3AIC8/WYh4EuqRjDllVa43d1FRfoo5v5RjYICEA5BajuBMAf+SPLU8VXOGmRrFVMlzn+vAWuoe0KlDOQnMA==}
 
   '@iconify/tools@5.0.12':
     resolution: {integrity: sha512-aFPwSFmFphUPVjNLUkgxgUPSPVgTEEjv0mE7NgvfoQBuE5TtsMrKa4HTY65cM5oXZ2a1xKQcW/RKhiOKEiAarw==}
@@ -2468,7 +2468,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@iconify-json/tabler@1.2.53':
+  '@iconify-json/tabler@1.2.54':
     dependencies:
       '@iconify/types': 2.0.0
 
